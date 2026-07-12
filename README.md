@@ -18,15 +18,15 @@ Open `index.html` in a browser, or serve the folder:
 npx serve .
 ```
 
-## WhatsApp placeholder
+## WhatsApp
 
-The Contact page WhatsApp button uses a placeholder number:
+Contact page button opens:
 
 ```
-https://wa.me/REPLACE_WITH_WHATSAPP_NUMBER
+https://wa.me/201289956384
 ```
 
-Replace `REPLACE_WITH_WHATSAPP_NUMBER` in `contact.html` with the full international number (digits only, no `+` or spaces), e.g. `2012xxxxxxx`.
+(+20128 9956384)
 
 ## Notes
 
